@@ -1,8 +1,10 @@
 use ExtUtils::MakeMaker;
 WriteMakefile(
   NAME         => 'Params::Validate::Dependencies',
-    META_MERGE => {
+    META_ADD => {
         license => 'open_source',
+},
+META_MERGE => {
         resources => {
             repository => 'https://github.com/DrHyde/perl-modules-Params-Validate-Dependencies',
             bugtracker => 'https://github.com/DrHyde/perl-modules-Params-Validate-Dependencies/issues',
